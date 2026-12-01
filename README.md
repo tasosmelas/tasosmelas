@@ -1,4 +1,4 @@
-## Hi, I’m Tasos 👋
+## Hi - I’m Tasos
 
 I have a background in Applied Informatics and an MSc in Applied Bioinformatics & Data Analysis. I’m interested in developing computational methods for biological research, especially where statistics, mathematical modeling, and scientific software come together.
 
