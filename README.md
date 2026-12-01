@@ -1,10 +1,11 @@
-## Hi — I'm Tasos
+## Hi, I’m Tasos 👋
 
-MSc student in Applied Bioinformatics & Data Analysis, interested in structural bioinformatics and the mathematical modeling of complex biological systems. 
+I have a background in Applied Informatics and an MSc in Applied Bioinformatics & Data Analysis. I’m interested in developing computational methods for biological research, especially where statistics, mathematical modeling, and scientific software come together.
 
 ### Featured projects
-- **Automated MD Trajectory Clustering:** A Python pipeline that uses HDBSCAN to cluster PCA-derived molecular dynamics data
-- **Robust inference under alignment assumptions:** sensitivity analysis of downstream inference to preprocessing choices
-- **RNA-seq EDA (GSE302199):** exploratory analysis of expression variability and biological signal
 
-📫 tasosmelas5@gmail.com
+- **[clusterMD](https://github.com/tasosmelas/clusterMD)** — A Python workflow that uses HDBSCAN to cluster molecular dynamics trajectories in multidimensional PCA and dihedral PCA space and selects representative structures from the original trajectory.
+- **Robust inference under alignment assumptions** — A sensitivity analysis of how alignment and preprocessing choices affect downstream inference.
+- **RNA-seq EDA (GSE302199)** — Exploratory analysis of gene expression variability and patterns across samples.
+
+📫 [tasosmelas5@gmail.com](mailto:tasosmelas5@gmail.com)
