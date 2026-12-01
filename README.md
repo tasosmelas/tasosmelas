@@ -4,7 +4,7 @@ I have a background in Applied Informatics and an MSc in Applied Bioinformatics 
 
 ### Featured projects
 
-- **[clusterMD](https://github.com/tasosmelas/clusterMD)** — A Python workflow that uses HDBSCAN to cluster molecular dynamics trajectories in multidimensional PCA and dihedral PCA space and selects representative structures from the original trajectory.
+- **[clusterMD](https://github.com/tasosmelas/clusterMD)** — A Python workflow that uses HDBSCAN to cluster molecular dynamics trajectories in multidimensional PCA and dihedral PCA space.
 - **Robust inference under alignment assumptions** — A sensitivity analysis of how alignment and preprocessing choices affect downstream inference.
 - **RNA-seq EDA (GSE302199)** — Exploratory analysis of gene expression variability and patterns across samples.
 
